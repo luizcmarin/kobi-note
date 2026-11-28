@@ -1,0 +1,1 @@
+import{in as e,rn as t}from"./index-j-cRtnq5.js";function n(e,t){return(e===`local`?`l`:`c`)+String(t??``)}function r(t){let n=e(t);return new Set(Array.isArray(n)?n.map(String):[])}function i(e,n){t(e,[...n])}function a(e,t,n){let r=new Set(t);return r.delete(n)||r.add(n),i(e,r),r}export{i,n,r,a as t};

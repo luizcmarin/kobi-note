@@ -1,0 +1,1 @@
+import{Mr as e,_n as t}from"./index-j-cRtnq5.js";var n=class{tabela;achados=null;emVoo=``;constructor(e){this.tabela=e}buscar(n){this.emVoo=n,t(this.tabela,n).then(t=>{this.emVoo===n&&(this.achados=t===null?null:new Set(t),e())}).catch(e=>{console.error(`${this.tabela}: a busca falhou.`,e)})}limpar(){this.achados=null,this.emVoo=``}};export{n as t};

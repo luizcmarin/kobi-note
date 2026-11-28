@@ -11,6 +11,7 @@ restringe, e esta página reproduz os avisos de copyright e os textos dessas lic
 | Lit | a base dos componentes de interface | BSD 3-Clause | Copyright (c) 2017 Google LLC. All rights reserved. |
 | Shoelace | a obra de que deriva o Kobi Kit, a biblioteca de componentes do aplicativo | MIT | Copyright (c) 2020 A Beautiful Site, LLC |
 | Tabler | partes adaptadas de componentes do Kobi Kit | MIT | Copyright (c) 2018-2026 The Tabler Authors |
+| Bryntum (edição Community) | partes adaptadas de componentes do Kobi Kit: o arraste e o empilhamento do mapa de ocupação e do cronograma, as colunas e a edição da grade, a escolha de vários cartões no quadro | MIT | Copyright (c) 2009-2026 Bryntum AB |
 | Tabler Icons | os ícones | MIT | Copyright (c) 2020-2026 Paweł Kuna |
 | PixiJS | as animações | MIT | Copyright (c) 2013-2023 Mathew Groves, Chad Engler |
 | Zod | a validação dos formulários | MIT | Copyright (c) 2025 Colin McDonnell |
@@ -45,8 +46,6 @@ reservado.
 | Componente | O que faz aqui | Licença | Aviso de copyright |
 | --- | --- | --- | --- |
 | Noto Sans | a letra do aplicativo e dos PDFs | SIL OFL 1.1 | Copyright 2022 The Noto Project Authors (<https://github.com/notofonts/latin-greek-cyrillic>) |
-| Noto Sans Arabic | a letra do árabe | SIL OFL 1.1 | Copyright 2022 The Noto Project Authors (<https://github.com/notofonts/arabic>) |
-| Noto Sans JP, SC e KR | a letra do japonês, do chinês e do coreano | SIL OFL 1.1 | Copyright 2014-2021 Adobe (<http://www.adobe.com/>), with Reserved Font Name 'Source' |
 
 ## Os textos das licenças
 

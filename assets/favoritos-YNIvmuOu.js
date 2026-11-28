@@ -1,0 +1,1 @@
+export{r as lerFavoritos}from"./favoritos-e2JSkl8p.js";

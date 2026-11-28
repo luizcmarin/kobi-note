@@ -1,0 +1,1 @@
+import{wn as e}from"./index-j-cRtnq5.js";function t(t,n=180){let r=e(t);return r.length>n?`${r.slice(0,n)}...`:r}function n(e){let t=document.querySelector(`kk-editor`);t!==null&&(t.value=e)}export{t as n,n as t};

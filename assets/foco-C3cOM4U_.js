@@ -1,0 +1,1 @@
+function e(e){if(!(e instanceof HTMLElement))return;let t=e;Promise.resolve(t.updateComplete).then(()=>e.focus())}export{e as t};

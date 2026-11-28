@@ -1,0 +1,1 @@
+import{On as e,nt as t,q as n,rt as r,tt as i}from"./index-j-cRtnq5.js";function a(t){return r(e.acoes,t)}function o(t){return i(e.acoes,{...t,avisar:n})}function s(n){return t(e.acoes,n)}export{o as n,s as r,a as t};
