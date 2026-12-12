@@ -1,1 +1,0 @@
-export{G as default}from"./index-j-cRtnq5.js";

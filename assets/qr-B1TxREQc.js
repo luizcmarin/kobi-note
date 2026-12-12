@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./qr-code-DgAocb6G.js","./index-BA1CMnt4.js","./index-DrbXnT9O.css"])))=>i.map(i=>d[i]);
+import{Kn as e}from"./index-BA1CMnt4.js";var t;function n(){return t??=e(()=>import(`./qr-code-DgAocb6G.js`),__vite__mapDeps([0,1,2]),import.meta.url)}export{n as t};

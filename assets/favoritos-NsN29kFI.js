@@ -1,0 +1,1 @@
+export{r as lerFavoritos}from"./favoritos-CKlSgQl2.js";

@@ -1,1 +1,0 @@
-export{n as CHAVE_FAVORITOS}from"./dados-Tn8zMtgD.js";

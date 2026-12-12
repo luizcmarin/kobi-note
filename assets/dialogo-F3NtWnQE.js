@@ -1,0 +1,1 @@
+import{C as e,G as t,K as n,Un as r,W as i}from"./index-BA1CMnt4.js";function a(e){return t(r.acoes,e)}function o(t){return i(r.acoes,{...t,avisar:e})}function s(e){return o({texto:r.acervo.excluirTexto,...e,rotuloConfirmar:r.acoes.excluir,variante:`danger`,falha:r.acervo.naoExcluido})}function c(e){return n(r.acoes,e)}export{c as i,o as n,s as r,a as t};

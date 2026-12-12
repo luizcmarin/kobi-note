@@ -1,0 +1,1 @@
+import{O as e,Tr as t,k as n}from"./index-BA1CMnt4.js";import{r}from"./directive-helpers-B7KRFocH.js";var i=e(class extends n{constructor(){super(...arguments),this.key=t}render(e,t){return this.key=e,t}update(e,[t,n]){return t!==this.key&&(r(e),this.key=t),n}});export{i as t};

@@ -1,0 +1,1 @@
+export{t as carregar}from"./dados-CliwaK2I.js";

@@ -1,0 +1,1 @@
+export{r as telaSobre}from"./tela-Cyl6ZpwS.js";
